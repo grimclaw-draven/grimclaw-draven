@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="388" viewBox="0 0 880 388" role="img" aria-labelledby="t d">
+<title id="t">Aaron Griem - Full-stack web developer</title>
+<desc id="d">Terminal window showing: Aaron Griem, full-stack web developer in Hamburg, Germany, Shopware 6 Certified Backend Developer (Intermediate) and certified trainer (AEVO, IHK). Stack: PHP, Symfony, Shopware 6, MySQL, Vue.js, Docker. Open to new opportunities.</desc>
+<style>.bg{fill:#0d1117;stroke:#30363d}.bar{fill:#161b22}.ln{stroke:#30363d}text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;font-size:16px;fill:#e6edf3;white-space:pre}.cap{fill:#8b949e;font-size:12px}.big{font-size:24px;font-weight:700}.big .m,.big .t{font-size:16px;font-weight:400}.p{fill:#3fb950}.t{fill:#e6edf3}.m{fill:#8b949e}.a{fill:#58a6ff}.e{fill:#f0883e;font-weight:700}.n{fill:#ffffff}.ty{clip-path:inset(0 100% 0 0);animation:type var(--d) steps(var(--c),end) var(--s) forwards}.cur{animation:blink 1.1s step-end infinite}@keyframes type{to{clip-path:inset(0 0 0 0)}}@keyframes blink{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.ty{animation:none;clip-path:none}.cur{animation:none}}</style>
+<rect class="bg" x="1" y="1" width="878" height="386" rx="10" stroke-width="1.5"/>
+<path class="bar" d="M1 11a10 10 0 0 1 10-10h858a10 10 0 0 1 10 10v30H1z"/>
+<line class="ln" x1="1" y1="41" x2="879" y2="41"/>
+<circle cx="24" cy="21" r="6" fill="#ff5f56"/><circle cx="46" cy="21" r="6" fill="#ffbd2e"/><circle cx="68" cy="21" r="6" fill="#27c93f"/>
+<text class="cap" x="440" y="25" text-anchor="middle">grimclaw-draven: zsh</text>
+<text class="ty" x="28" y="84" style="--d:0.36s;--c:8;--s:0.4s"><tspan class="p">$ </tspan><tspan class="t">whoami</tspan></text>
+<text class="ty big" x="28" y="124" style="--d:1.71s;--c:38;--s:1.2s"><tspan class="n">Aaron Griem</tspan><tspan class="m"> · </tspan><tspan class="t">Full-stack web developer</tspan></text>
+<text class="ty" x="28" y="150" style="--d:0.72s;--c:16;--s:2.9s"><tspan class="m">Hamburg, Germany</tspan></text>
+<text class="ty" x="28" y="176" style="--d:2.48s;--c:55;--s:3.9s"><tspan class="p">✔ </tspan><tspan class="m">Shopware 6 Certified Backend Developer (Intermediate)</tspan></text>
+<text class="ty" x="28" y="202" style="--d:1.44s;--c:32;--s:6.2s"><tspan class="p">✔ </tspan><tspan class="m">Certified trainer (AEVO / IHK)</tspan></text>
+<text class="ty" x="28" y="246" style="--d:0.67s;--c:15;--s:7.6s"><tspan class="p">$ </tspan><tspan class="t">cat stack.txt</tspan></text>
+<text class="ty" x="28" y="272" style="--d:2.34s;--c:52;--s:8.6s"><tspan class="a">PHP · Symfony · Shopware 6 · MySQL · Vue.js · Docker</tspan></text>
+<text class="ty" x="28" y="316" style="--d:0.58s;--c:13;--s:10.2s"><tspan class="p">$ </tspan><tspan class="t">./status.sh</tspan></text>
+<text class="ty" x="28" y="342" style="--d:1.12s;--c:25;--s:11.2s"><tspan class="e">Open to new opportunities</tspan></text>
+<text x="28" y="374" opacity="1"><tspan class="p">$ </tspan><tspan class="cur a">▌</tspan></text>
+</svg>
