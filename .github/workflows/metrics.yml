@@ -50,6 +50,9 @@ jobs:
           user: grimclaw-draven
           filename: isocalendar-dark.svg
           output_action: none
+          plugins_errors_fatal: yes
+          retries: 2
+          retries_delay: 60
           base: header
           config_timezone: Europe/Berlin
           extras_css: ${{ env.EXTRAS_CSS_DARK }}
@@ -63,45 +66,46 @@ jobs:
           user: grimclaw-draven
           filename: isocalendar-light.svg
           output_action: none
+          plugins_errors_fatal: yes
+          retries: 2
+          retries_delay: 60
           base: header
           config_timezone: Europe/Berlin
           extras_css: ${{ env.EXTRAS_CSS_LIGHT }}
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-      - name: Languages (dark)
+      - name: Calendar (dark)
         uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: grimclaw-draven
-          filename: languages-dark.svg
+          filename: calendar-dark.svg
           output_action: none
+          plugins_errors_fatal: yes
+          retries: 2
+          retries_delay: 60
           base: ""
           config_timezone: Europe/Berlin
           extras_css: ${{ env.EXTRAS_CSS_DARK }}
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_indepth: yes
-          plugin_languages_limit: 8
-          plugin_languages_ignored: >-
-            html, css, scss, twig, blade, less, makefile, dockerfile
+          plugin_calendar: yes
+          plugin_calendar_limit: 4
 
-      - name: Languages (light)
+      - name: Calendar (light)
         uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: grimclaw-draven
-          filename: languages-light.svg
+          filename: calendar-light.svg
           output_action: none
+          plugins_errors_fatal: yes
+          retries: 2
+          retries_delay: 60
           base: ""
           config_timezone: Europe/Berlin
           extras_css: ${{ env.EXTRAS_CSS_LIGHT }}
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_indepth: yes
-          plugin_languages_limit: 8
-          plugin_languages_ignored: >-
-            html, css, scss, twig, blade, less, makefile, dockerfile
+          plugin_calendar: yes
+          plugin_calendar_limit: 4
 
       - name: Activity (dark)
         uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
@@ -110,6 +114,9 @@ jobs:
           user: grimclaw-draven
           filename: activity-dark.svg
           output_action: none
+          plugins_errors_fatal: yes
+          retries: 2
+          retries_delay: 60
           base: ""
           config_timezone: Europe/Berlin
           extras_css: ${{ env.EXTRAS_CSS_DARK }}
@@ -125,6 +132,9 @@ jobs:
           user: grimclaw-draven
           filename: activity-light.svg
           output_action: none
+          plugins_errors_fatal: yes
+          retries: 2
+          retries_delay: 60
           base: ""
           config_timezone: Europe/Berlin
           extras_css: ${{ env.EXTRAS_CSS_LIGHT }}
@@ -136,11 +146,20 @@ jobs:
       - name: Commit renders
         run: |
           mkdir -p assets/metrics
+          for f in isocalendar calendar activity; do
+            for v in dark light; do
+              if [ ! -s "/metrics_renders/$f-$v.svg" ]; then
+                echo "::error::Missing render: $f-$v.svg"
+                exit 1
+              fi
+            done
+          done
+          rm -f assets/metrics/*.svg
           sudo cp /metrics_renders/*.svg assets/metrics/
           sudo chown -R "$(id -u):$(id -g)" assets/metrics
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/metrics
+          git add -A assets/metrics
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

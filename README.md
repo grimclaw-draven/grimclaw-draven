@@ -155,8 +155,8 @@ _Private projects are not linked yet; some will go public later._
     <td width="50%" valign="top">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/languages-dark.svg">
-  <img alt="Most used languages" src="assets/metrics/languages-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/calendar-dark.svg">
+  <img alt="Monthly contribution calendar" src="assets/metrics/calendar-light.svg">
 </picture>
 
     </td>
@@ -328,8 +328,8 @@ _Private Projekte sind noch nicht verlinkt; einige werden später öffentlich._
     <td width="50%" valign="top">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/languages-dark.svg">
-  <img alt="Am häufigsten genutzte Sprachen" src="assets/metrics/languages-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/calendar-dark.svg">
+  <img alt="Monatlicher Beitragskalender" src="assets/metrics/calendar-light.svg">
 </picture>
 
     </td>
