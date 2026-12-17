@@ -1,0 +1,156 @@
+# Setup (one time):
+# - Create a classic personal access token with the scopes read:user and public_repo.
+#   Never grant the repo scope.
+# - Save it as the secret METRICS_TOKEN under Settings > Secrets and variables > Actions.
+# - Renew the token before it expires, otherwise the metrics images stop updating.
+# - Run manually via Actions > Metrics > Run workflow.
+
+name: Metrics
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/metrics/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metrics
+  cancel-in-progress: false
+
+env:
+  EXTRAS_CSS_DARK: |
+    svg { color: #9198a1; }
+    h1, h2, h3 { color: #58a6ff; }
+    .field svg { fill: #9198a1; }
+  EXTRAS_CSS_LIGHT: |
+    svg { color: #59636e; }
+    h1, h2, h3 { color: #0969da; }
+    .field svg { fill: #59636e; }
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # output_action: none renders to /metrics_renders on the runner only.
+      # All files are copied and committed once in the last step.
+      - name: Isocalendar (dark)
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: grimclaw-draven
+          filename: isocalendar-dark.svg
+          output_action: none
+          base: header
+          config_timezone: Europe/Berlin
+          extras_css: ${{ env.EXTRAS_CSS_DARK }}
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+      - name: Isocalendar (light)
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: grimclaw-draven
+          filename: isocalendar-light.svg
+          output_action: none
+          base: header
+          config_timezone: Europe/Berlin
+          extras_css: ${{ env.EXTRAS_CSS_LIGHT }}
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+      - name: Languages (dark)
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: grimclaw-draven
+          filename: languages-dark.svg
+          output_action: none
+          base: ""
+          config_timezone: Europe/Berlin
+          extras_css: ${{ env.EXTRAS_CSS_DARK }}
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_indepth: yes
+          plugin_languages_limit: 8
+          plugin_languages_ignored: >-
+            html, css, scss, twig, blade, less, makefile, dockerfile
+
+      - name: Languages (light)
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: grimclaw-draven
+          filename: languages-light.svg
+          output_action: none
+          base: ""
+          config_timezone: Europe/Berlin
+          extras_css: ${{ env.EXTRAS_CSS_LIGHT }}
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_indepth: yes
+          plugin_languages_limit: 8
+          plugin_languages_ignored: >-
+            html, css, scss, twig, blade, less, makefile, dockerfile
+
+      - name: Activity (dark)
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: grimclaw-draven
+          filename: activity-dark.svg
+          output_action: none
+          base: ""
+          config_timezone: Europe/Berlin
+          extras_css: ${{ env.EXTRAS_CSS_DARK }}
+          plugin_activity: yes
+          plugin_activity_limit: 6
+          plugin_activity_days: 30
+          plugin_activity_visibility: public
+
+      - name: Activity (light)
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: grimclaw-draven
+          filename: activity-light.svg
+          output_action: none
+          base: ""
+          config_timezone: Europe/Berlin
+          extras_css: ${{ env.EXTRAS_CSS_LIGHT }}
+          plugin_activity: yes
+          plugin_activity_limit: 6
+          plugin_activity_days: 30
+          plugin_activity_visibility: public
+
+      - name: Commit renders
+        run: |
+          mkdir -p assets/metrics
+          sudo cp /metrics_renders/*.svg assets/metrics/
+          sudo chown -R "$(id -u):$(id -g)" assets/metrics
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/metrics
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(metrics): update generated metrics [skip ci]"
+            for attempt in 1 2; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push attempt $attempt failed."
+              git rebase --abort 2>/dev/null || true
+            done
+            exit 1
+          fi
