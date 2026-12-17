@@ -46,8 +46,8 @@ Full-stack web developer from Hamburg, Germany, specialised in **PHP, Symfony an
 Public and free on GitHub and CurseForge. Written in Lua.
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 **BerufeTracker**
 
@@ -57,8 +57,8 @@ Tracks the profession materials you still need across all your characters and ba
 
 ![public](https://img.shields.io/badge/public-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/BerufeTracker) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **SpellRankUp**
 
@@ -68,10 +68,10 @@ Puts newly learned spell ranks on your action bars automatically.
 
 ![public](https://img.shields.io/badge/public-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/SpellRankUp) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **CharSync**
 
@@ -81,18 +81,18 @@ Copies settings between characters, with a before/after diff.
 
 ![public](https://img.shields.io/badge/public-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/CharSync) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 #### Other projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 **Novella**
 
@@ -102,8 +102,8 @@ Collaborative writing workshop app for drafting texts together, with change trac
 
 ![private](https://img.shields.io/badge/private-6e7781?style=flat-square)
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **Ultimate PSP Drive**
 
@@ -113,10 +113,10 @@ Memory Stick PRO Duo emulator on an RP2350 (Raspberry Pi Pico 2) to break the 12
 
 ![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in development](https://img.shields.io/badge/in_development-bf8700?style=flat-square)
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **Verkaufsmanager**
 
@@ -126,8 +126,8 @@ Desktop crosslisting tool for second-hand marketplaces.
 
 ![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in planning](https://img.shields.io/badge/in_planning-0969da?style=flat-square)
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **PDFusion**
 
@@ -137,38 +137,32 @@ Desktop app to merge PDFs with page selection.
 
 ![coming soon](https://img.shields.io/badge/coming_soon-8250df?style=flat-square)
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 _Private projects are not linked yet; some will go public later._
 
-### Activity
+### GitHub metrics
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/isocalendar-dark.svg">
-  <img alt="GitHub contribution calendar" src="assets/metrics/isocalendar-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/metrics/isocalendar-dark.svg">
+<img alt="GitHub contribution calendar, isometric view" src="assets/metrics/isocalendar-light.svg">
 </picture>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td valign="top">
+
+**Contributions by year**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/calendar-dark.svg">
-  <img alt="Monthly contribution calendar" src="assets/metrics/calendar-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/metrics/calendar-dark.svg">
+<img alt="Contributions by year, calendar view" src="assets/metrics/calendar-light.svg">
 </picture>
 
-    </td>
-    <td width="50%" valign="top">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/activity-dark.svg">
-  <img alt="Recent GitHub activity" src="assets/metrics/activity-light.svg">
-</picture>
-
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ### Get in touch
@@ -219,8 +213,8 @@ Full-Stack-Webentwickler aus Hamburg, spezialisiert auf **PHP, Symfony und Shopw
 Öffentlich und kostenlos auf GitHub und CurseForge. Geschrieben in Lua.
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 **BerufeTracker**
 
@@ -230,8 +224,8 @@ Zeigt, welche Berufsmaterialien du über alle Charaktere und Banken hinweg noch 
 
 ![öffentlich](https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/BerufeTracker) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **SpellRankUp**
 
@@ -241,10 +235,10 @@ Legt neu gelernte Zauberränge automatisch auf deine Aktionsleisten.
 
 ![öffentlich](https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/SpellRankUp) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **CharSync**
 
@@ -254,18 +248,18 @@ Kopiert Einstellungen zwischen Charakteren, mit Vorher-/Nachher-Vergleich.
 
 ![öffentlich](https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/CharSync) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 #### Weitere Projekte
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 **Novella**
 
@@ -275,8 +269,8 @@ Kollaborative Schreibwerkstatt-App, um Texte gemeinsam zu entwerfen, mit Änderu
 
 ![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square)
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **Ultimate PSP Drive**
 
@@ -286,10 +280,10 @@ Memory-Stick-PRO-Duo-Emulator auf einem RP2350 (Raspberry Pi Pico 2), um das 128
 
 ![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Entwicklung](https://img.shields.io/badge/in_Entwicklung-bf8700?style=flat-square)
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **Verkaufsmanager**
 
@@ -299,8 +293,8 @@ Desktop-Tool zum Crosslisting auf Second-Hand-Marktplätzen.
 
 ![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Planung](https://img.shields.io/badge/in_Planung-0969da?style=flat-square)
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **PDFusion**
 
@@ -310,38 +304,32 @@ Desktop-App zum Zusammenführen von PDFs mit Seitenauswahl.
 
 ![bald verfügbar](https://img.shields.io/badge/bald_verfügbar-8250df?style=flat-square)
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 _Private Projekte sind noch nicht verlinkt; einige werden später öffentlich._
 
-### Aktivität
+### GitHub-Statistiken
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/isocalendar-dark.svg">
-  <img alt="GitHub-Beitragskalender" src="assets/metrics/isocalendar-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/metrics/isocalendar-dark.svg">
+<img alt="GitHub-Beitragskalender, isometrische Ansicht" src="assets/metrics/isocalendar-light.svg">
 </picture>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td valign="top">
+
+**Beiträge nach Jahr**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/calendar-dark.svg">
-  <img alt="Monatlicher Beitragskalender" src="assets/metrics/calendar-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/metrics/calendar-dark.svg">
+<img alt="Beiträge nach Jahr, Kalenderansicht" src="assets/metrics/calendar-light.svg">
 </picture>
 
-    </td>
-    <td width="50%" valign="top">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/activity-dark.svg">
-  <img alt="Letzte GitHub-Aktivität" src="assets/metrics/activity-light.svg">
-</picture>
-
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ### Kontakt

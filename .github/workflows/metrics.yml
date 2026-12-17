@@ -25,6 +25,11 @@ concurrency:
 
 env:
   EXTRAS_CSS_DARK: |
+    [fill="#ebedf0"] { fill: #21262d; }
+    [fill="#9be9a8"] { fill: #0e4429; }
+    [fill="#40c463"] { fill: #006d32; }
+    [fill="#30a14e"] { fill: #26a641; }
+    [fill="#216e39"] { fill: #39d353; }
     svg { color: #9198a1; }
     h1, h2, h3 { color: #58a6ff; }
     .field svg { fill: #9198a1; }
@@ -107,46 +112,10 @@ jobs:
           plugin_calendar: yes
           plugin_calendar_limit: 4
 
-      - name: Activity (dark)
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: grimclaw-draven
-          filename: activity-dark.svg
-          output_action: none
-          plugins_errors_fatal: yes
-          retries: 2
-          retries_delay: 60
-          base: ""
-          config_timezone: Europe/Berlin
-          extras_css: ${{ env.EXTRAS_CSS_DARK }}
-          plugin_activity: yes
-          plugin_activity_limit: 6
-          plugin_activity_days: 30
-          plugin_activity_visibility: public
-
-      - name: Activity (light)
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: grimclaw-draven
-          filename: activity-light.svg
-          output_action: none
-          plugins_errors_fatal: yes
-          retries: 2
-          retries_delay: 60
-          base: ""
-          config_timezone: Europe/Berlin
-          extras_css: ${{ env.EXTRAS_CSS_LIGHT }}
-          plugin_activity: yes
-          plugin_activity_limit: 6
-          plugin_activity_days: 30
-          plugin_activity_visibility: public
-
       - name: Commit renders
         run: |
           mkdir -p assets/metrics
-          for f in isocalendar calendar activity; do
+          for f in isocalendar calendar; do
             for v in dark light; do
               if [ ! -s "/metrics_renders/$f-$v.svg" ]; then
                 echo "::error::Missing render: $f-$v.svg"
