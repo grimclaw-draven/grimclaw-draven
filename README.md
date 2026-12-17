@@ -152,13 +152,23 @@ _Private projects are not linked yet; some will go public later._
 
 <table>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 **Contributions by year**
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/calendar-dark.svg">
 <img alt="Contributions by year, calendar view" src="assets/metrics/calendar-light.svg">
+</picture>
+
+</td>
+<td width="50%" valign="top">
+
+**Most used languages**
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/metrics/languages-dark.svg">
+<img alt="Most used languages" src="assets/metrics/languages-light.svg">
 </picture>
 
 </td>
@@ -319,13 +329,23 @@ _Private Projekte sind noch nicht verlinkt; einige werden später öffentlich._
 
 <table>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 **Beiträge nach Jahr**
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/calendar-dark.svg">
 <img alt="Beiträge nach Jahr, Kalenderansicht" src="assets/metrics/calendar-light.svg">
+</picture>
+
+</td>
+<td width="50%" valign="top">
+
+**Am häufigsten genutzte Sprachen**
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/metrics/languages-dark.svg">
+<img alt="Am häufigsten genutzte Sprachen" src="assets/metrics/languages-light.svg">
 </picture>
 
 </td>

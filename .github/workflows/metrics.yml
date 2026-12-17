@@ -112,10 +112,60 @@ jobs:
           plugin_calendar: yes
           plugin_calendar_limit: 4
 
+      - name: Languages (dark)
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: grimclaw-draven
+          filename: languages-dark.svg
+          output_action: none
+          plugins_errors_fatal: yes
+          retries: 2
+          retries_delay: 60
+          base: ""
+          config_timezone: Europe/Berlin
+          extras_css: ${{ env.EXTRAS_CSS_DARK }}
+          plugin_languages: yes
+          plugin_languages_indepth: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+          plugin_languages_limit: 8
+          plugin_languages_colors: >-
+            lua:#5b7cfa, python:#3776ab, php:#8892bf, typescript:#3178c6,
+            javascript:#f1e05a, rust:#dea584, vue:#41b883
+          plugin_languages_analysis_timeout: 30
+          plugin_languages_ignored: >-
+            html, css, scss, twig, blade, less, makefile, dockerfile
+
+      - name: Languages (light)
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: grimclaw-draven
+          filename: languages-light.svg
+          output_action: none
+          plugins_errors_fatal: yes
+          retries: 2
+          retries_delay: 60
+          base: ""
+          config_timezone: Europe/Berlin
+          extras_css: ${{ env.EXTRAS_CSS_LIGHT }}
+          plugin_languages: yes
+          plugin_languages_indepth: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+          plugin_languages_limit: 8
+          plugin_languages_colors: >-
+            lua:#5b7cfa, python:#3776ab, php:#8892bf, typescript:#3178c6,
+            javascript:#f1e05a, rust:#dea584, vue:#41b883
+          plugin_languages_analysis_timeout: 30
+          plugin_languages_ignored: >-
+            html, css, scss, twig, blade, less, makefile, dockerfile
+
       - name: Commit renders
         run: |
           mkdir -p assets/metrics
-          for f in isocalendar calendar; do
+          for f in isocalendar calendar languages; do
             for v in dark light; do
               if [ ! -s "/metrics_renders/$f-$v.svg" ]; then
                 echo "::error::Missing render: $f-$v.svg"
