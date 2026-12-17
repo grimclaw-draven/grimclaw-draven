@@ -55,7 +55,7 @@ Tracks the profession materials you still need across all your characters and ba
 
 `Lua`
 
-![public](https://img.shields.io/badge/public-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/BerufeTracker) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
+<img alt="public" src="https://img.shields.io/badge/public-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/BerufeTracker"><img alt="BerufeTracker on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a> <a href="https://www.curseforge.com/members/grimclaw_draven/projects"><img alt="BerufeTracker on CurseForge" src="https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -66,7 +66,7 @@ Puts newly learned spell ranks on your action bars automatically.
 
 `Lua`
 
-![public](https://img.shields.io/badge/public-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/SpellRankUp) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
+<img alt="public" src="https://img.shields.io/badge/public-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/SpellRankUp"><img alt="SpellRankUp on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a> <a href="https://www.curseforge.com/members/grimclaw_draven/projects"><img alt="SpellRankUp on CurseForge" src="https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white"></a>
 
 </td>
 </tr>
@@ -79,10 +79,16 @@ Copies settings between characters, with a before/after diff.
 
 `Lua`
 
-![public](https://img.shields.io/badge/public-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/CharSync) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
+<img alt="public" src="https://img.shields.io/badge/public-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/CharSync"><img alt="CharSync on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a> <a href="https://www.curseforge.com/members/grimclaw_draven/projects"><img alt="CharSync on CurseForge" src="https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white"></a>
 
 </td>
 <td width="50%" valign="top">
+
+**More addons**
+
+All my World of Warcraft addons on CurseForge.
+
+<a href="https://www.curseforge.com/members/grimclaw_draven/projects"><img alt="More addons on CurseForge" src="https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white"></a>
 
 </td>
 </tr>
@@ -232,7 +238,7 @@ Zeigt, welche Berufsmaterialien du über alle Charaktere und Banken hinweg noch 
 
 `Lua`
 
-![öffentlich](https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/BerufeTracker) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
+<img alt="öffentlich" src="https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/BerufeTracker"><img alt="BerufeTracker on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a> <a href="https://www.curseforge.com/members/grimclaw_draven/projects"><img alt="BerufeTracker on CurseForge" src="https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -243,7 +249,7 @@ Legt neu gelernte Zauberränge automatisch auf deine Aktionsleisten.
 
 `Lua`
 
-![öffentlich](https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/SpellRankUp) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
+<img alt="öffentlich" src="https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/SpellRankUp"><img alt="SpellRankUp on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a> <a href="https://www.curseforge.com/members/grimclaw_draven/projects"><img alt="SpellRankUp on CurseForge" src="https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white"></a>
 
 </td>
 </tr>
@@ -256,10 +262,16 @@ Kopiert Einstellungen zwischen Charakteren, mit Vorher-/Nachher-Vergleich.
 
 `Lua`
 
-![öffentlich](https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square) [GitHub](https://github.com/grimclaw-draven/CharSync) · [CurseForge](https://www.curseforge.com/members/grimclaw_draven/projects)
+<img alt="öffentlich" src="https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/CharSync"><img alt="CharSync on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a> <a href="https://www.curseforge.com/members/grimclaw_draven/projects"><img alt="CharSync on CurseForge" src="https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white"></a>
 
 </td>
 <td width="50%" valign="top">
+
+**Weitere Addons**
+
+Alle meine World-of-Warcraft-Addons auf CurseForge.
+
+<a href="https://www.curseforge.com/members/grimclaw_draven/projects"><img alt="Weitere Addons auf CurseForge" src="https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white"></a>
 
 </td>
 </tr>
