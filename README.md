@@ -19,7 +19,7 @@ Full-stack web developer from Hamburg, Germany, specialised in **PHP, Symfony an
 - I mentor an apprentice, onboard interns and new colleagues, run trainings and do code reviews.
 - Shopware 6 Certified Backend Developer (Intermediate).
 - Certified trainer (AEVO), registered with the IHK.
-- Currently exploring Rust and Tauri.
+- Currently exploring React, TypeScript, Rust and Tauri.
 - Open to new opportunities.
 
 ### Tech stack
@@ -202,7 +202,7 @@ Full-Stack-Webentwickler aus Hamburg, spezialisiert auf **PHP, Symfony und Shopw
 - Ich betreue einen Auszubildenden, begleite Praktikanten und neue Kollegen beim Einstieg, halte Schulungen und mache Code-Reviews.
 - Shopware 6 Certified Backend Developer (Intermediate).
 - Ausbilder nach AEVO, bei der IHK eingetragen.
-- Aktuell beschäftige ich mich mit Rust und Tauri.
+- Aktuell beschäftige ich mich mit React, TypeScript, Rust und Tauri.
 - Offen für neue Möglichkeiten.
 
 ### Tech-Stack
