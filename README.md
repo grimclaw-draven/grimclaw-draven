@@ -111,6 +111,19 @@ Desktop app to merge PDFs with page selection.
 </td>
 <td width="50%" valign="top">
 
+**Dice Score**
+
+Digital score sheet for dice games with real dice: several players on one device, switchable designs and colours.
+
+`Flutter` `Dart`
+
+![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in planning](https://img.shields.io/badge/in_planning-0969da?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **Ultimate PSP Drive**
 
 Memory Stick PRO Duo emulator on an RP2350 (Raspberry Pi Pico 2) to break the 128 GiB limit of microSD adapters.
@@ -120,8 +133,6 @@ Memory Stick PRO Duo emulator on an RP2350 (Raspberry Pi Pico 2) to break the 12
 ![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in development](https://img.shields.io/badge/in_development-bf8700?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Verkaufsmanager**
@@ -133,6 +144,8 @@ Desktop crosslisting tool for second-hand marketplaces.
 ![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in planning](https://img.shields.io/badge/in_planning-0969da?style=flat-square)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Novella**
@@ -142,6 +155,17 @@ Collaborative writing workshop app for drafting texts together, with change trac
 `Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
 
 ![private](https://img.shields.io/badge/private-6e7781?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+**Pokemon Event Notifier**
+
+Sends a push notification to your phone when a new Pokemon distribution event is listed or starts.
+
+`Python` `GitHub Actions`
+
+![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in development](https://img.shields.io/badge/in_development-bf8700?style=flat-square)
 
 </td>
 </tr>
@@ -294,6 +318,19 @@ Desktop-App zum Zusammenführen von PDFs mit Seitenauswahl.
 </td>
 <td width="50%" valign="top">
 
+**Dice Score**
+
+Digitaler Punktezettel für Würfelspiele mit echten Würfeln: mehrere Spielende auf einem Gerät, umschaltbare Designs und Farben.
+
+`Flutter` `Dart`
+
+![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Planung](https://img.shields.io/badge/in_Planung-0969da?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **Ultimate PSP Drive**
 
 Memory-Stick-PRO-Duo-Emulator auf einem RP2350 (Raspberry Pi Pico 2), um das 128-GiB-Limit von microSD-Adaptern zu umgehen.
@@ -303,8 +340,6 @@ Memory-Stick-PRO-Duo-Emulator auf einem RP2350 (Raspberry Pi Pico 2), um das 128
 ![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Entwicklung](https://img.shields.io/badge/in_Entwicklung-bf8700?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Verkaufsmanager**
@@ -316,6 +351,8 @@ Desktop-Tool zum Crosslisting auf Second-Hand-Marktplätzen.
 ![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Planung](https://img.shields.io/badge/in_Planung-0969da?style=flat-square)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Novella**
@@ -325,6 +362,17 @@ Kollaborative Schreibwerkstatt-App, um Texte gemeinsam zu entwerfen, mit Änderu
 `Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
 
 ![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+**Pokemon Event Notifier**
+
+Schickt eine Push-Benachrichtigung aufs Handy, sobald ein neues Pokemon-Verteilungsevent gelistet wird oder startet.
+
+`Python` `GitHub Actions`
+
+![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Entwicklung](https://img.shields.io/badge/in_Entwicklung-bf8700?style=flat-square)
 
 </td>
 </tr>
