@@ -141,7 +141,7 @@ Desktop app to merge PDFs with page selection.
 
 `Python` `tkinter` `pypdf`
 
-![coming soon](https://img.shields.io/badge/coming_soon-8250df?style=flat-square)
+<img alt="public" src="https://img.shields.io/badge/public-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/PDFusion"><img alt="PDFusion on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
 
 </td>
 </tr>
@@ -324,7 +324,7 @@ Desktop-App zum Zusammenführen von PDFs mit Seitenauswahl.
 
 `Python` `tkinter` `pypdf`
 
-![bald verfügbar](https://img.shields.io/badge/bald_verfügbar-8250df?style=flat-square)
+<img alt="öffentlich" src="https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/PDFusion"><img alt="PDFusion on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
 
 </td>
 </tr>
