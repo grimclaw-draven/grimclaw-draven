@@ -49,7 +49,7 @@ Public and free on GitHub and CurseForge. Written in Lua.
 <tr>
 <td width="50%" valign="top">
 
-**BerufeTracker**
+**[BerufeTracker](https://github.com/grimclaw-draven/BerufeTracker)**
 
 Tracks the profession materials you still need across all your characters and banks.
 
@@ -60,7 +60,7 @@ Tracks the profession materials you still need across all your characters and ba
 </td>
 <td width="50%" valign="top">
 
-**SpellRankUp**
+**[SpellRankUp](https://github.com/grimclaw-draven/SpellRankUp)**
 
 Puts newly learned spell ranks on your action bars automatically.
 
@@ -73,7 +73,7 @@ Puts newly learned spell ranks on your action bars automatically.
 <tr>
 <td width="50%" valign="top">
 
-**CharSync**
+**[CharSync](https://github.com/grimclaw-draven/CharSync)**
 
 Copies settings between characters, with a before/after diff.
 
@@ -84,7 +84,7 @@ Copies settings between characters, with a before/after diff.
 </td>
 <td width="50%" valign="top">
 
-**More addons**
+**[More addons](https://www.curseforge.com/members/grimclaw_draven/projects)**
 
 All my World of Warcraft addons on CurseForge.
 
@@ -100,7 +100,7 @@ All my World of Warcraft addons on CurseForge.
 <tr>
 <td width="50%" valign="top">
 
-**PDFusion**
+**[PDFusion](https://github.com/grimclaw-draven/PDFusion)**
 
 Desktop app to merge PDFs with page selection.
 
@@ -232,7 +232,7 @@ Full-Stack-Webentwickler aus Hamburg, spezialisiert auf **PHP, Symfony und Shopw
 <tr>
 <td width="50%" valign="top">
 
-**BerufeTracker**
+**[BerufeTracker](https://github.com/grimclaw-draven/BerufeTracker)**
 
 Zeigt, welche Berufsmaterialien du über alle Charaktere und Banken hinweg noch brauchst.
 
@@ -243,7 +243,7 @@ Zeigt, welche Berufsmaterialien du über alle Charaktere und Banken hinweg noch 
 </td>
 <td width="50%" valign="top">
 
-**SpellRankUp**
+**[SpellRankUp](https://github.com/grimclaw-draven/SpellRankUp)**
 
 Legt neu gelernte Zauberränge automatisch auf deine Aktionsleisten.
 
@@ -256,7 +256,7 @@ Legt neu gelernte Zauberränge automatisch auf deine Aktionsleisten.
 <tr>
 <td width="50%" valign="top">
 
-**CharSync**
+**[CharSync](https://github.com/grimclaw-draven/CharSync)**
 
 Kopiert Einstellungen zwischen Charakteren, mit Vorher-/Nachher-Vergleich.
 
@@ -267,7 +267,7 @@ Kopiert Einstellungen zwischen Charakteren, mit Vorher-/Nachher-Vergleich.
 </td>
 <td width="50%" valign="top">
 
-**Weitere Addons**
+**[Weitere Addons](https://www.curseforge.com/members/grimclaw_draven/projects)**
 
 Alle meine World-of-Warcraft-Addons auf CurseForge.
 
@@ -283,7 +283,7 @@ Alle meine World-of-Warcraft-Addons auf CurseForge.
 <tr>
 <td width="50%" valign="top">
 
-**PDFusion**
+**[PDFusion](https://github.com/grimclaw-draven/PDFusion)**
 
 Desktop-App zum Zusammenführen von PDFs mit Seitenauswahl.
 
