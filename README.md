@@ -100,13 +100,13 @@ All my World of Warcraft addons on CurseForge.
 <tr>
 <td width="50%" valign="top">
 
-**Novella**
+**PDFusion**
 
-Collaborative writing workshop app for drafting texts together, with change tracking, amendments and PDF export. CI with static analysis, mutation testing and E2E tests.
+Desktop app to merge PDFs with page selection.
 
-`Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
+`Python` `tkinter` `pypdf`
 
-![private](https://img.shields.io/badge/private-6e7781?style=flat-square)
+<img alt="public" src="https://img.shields.io/badge/public-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/PDFusion"><img alt="PDFusion on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -135,13 +135,13 @@ Desktop crosslisting tool for second-hand marketplaces.
 </td>
 <td width="50%" valign="top">
 
-**PDFusion**
+**Novella**
 
-Desktop app to merge PDFs with page selection.
+Collaborative writing workshop app for drafting texts together, with change tracking, amendments and PDF export. CI with static analysis, mutation testing and E2E tests.
 
-`Python` `tkinter` `pypdf`
+`Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
 
-<img alt="public" src="https://img.shields.io/badge/public-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/PDFusion"><img alt="PDFusion on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
+![private](https://img.shields.io/badge/private-6e7781?style=flat-square)
 
 </td>
 </tr>
@@ -283,13 +283,13 @@ Alle meine World-of-Warcraft-Addons auf CurseForge.
 <tr>
 <td width="50%" valign="top">
 
-**Novella**
+**PDFusion**
 
-Kollaborative Schreibwerkstatt-App, um Texte gemeinsam zu entwerfen, mit Änderungsverfolgung, Änderungsanträgen und PDF-Export. CI mit statischer Analyse, Mutation Testing und E2E-Tests.
+Desktop-App zum Zusammenführen von PDFs mit Seitenauswahl.
 
-`Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
+`Python` `tkinter` `pypdf`
 
-![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square)
+<img alt="öffentlich" src="https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/PDFusion"><img alt="PDFusion on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -318,13 +318,13 @@ Desktop-Tool zum Crosslisting auf Second-Hand-Marktplätzen.
 </td>
 <td width="50%" valign="top">
 
-**PDFusion**
+**Novella**
 
-Desktop-App zum Zusammenführen von PDFs mit Seitenauswahl.
+Kollaborative Schreibwerkstatt-App, um Texte gemeinsam zu entwerfen, mit Änderungsverfolgung, Änderungsanträgen und PDF-Export. CI mit statischer Analyse, Mutation Testing und E2E-Tests.
 
-`Python` `tkinter` `pypdf`
+`Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
 
-<img alt="öffentlich" src="https://img.shields.io/badge/öffentlich-2ea44f?style=flat-square"> <a href="https://github.com/grimclaw-draven/PDFusion"><img alt="PDFusion on GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
+![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square)
 
 </td>
 </tr>
