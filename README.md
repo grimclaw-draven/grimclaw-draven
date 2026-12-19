@@ -128,7 +128,7 @@ Memory Stick PRO Duo emulator on an RP2350 (Raspberry Pi Pico 2) to break the 12
 
 Desktop crosslisting tool for second-hand marketplaces.
 
-`Tauri 2` `Rust` `React` `TypeScript` `SQLite`
+`Tauri 2` `Rust` `React` `TypeScript` `SQLite`
 
 ![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in planning](https://img.shields.io/badge/in_planning-0969da?style=flat-square)
 
@@ -139,7 +139,7 @@ Desktop crosslisting tool for second-hand marketplaces.
 
 Collaborative writing workshop app for drafting texts together, with change tracking, amendments and PDF export. CI with static analysis, mutation testing and E2E tests.
 
-`Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
+`Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
 
 ![private](https://img.shields.io/badge/private-6e7781?style=flat-square)
 
@@ -311,7 +311,7 @@ Memory-Stick-PRO-Duo-Emulator auf einem RP2350 (Raspberry Pi Pico 2), um das 128
 
 Desktop-Tool zum Crosslisting auf Second-Hand-Marktplätzen.
 
-`Tauri 2` `Rust` `React` `TypeScript` `SQLite`
+`Tauri 2` `Rust` `React` `TypeScript` `SQLite`
 
 ![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Planung](https://img.shields.io/badge/in_Planung-0969da?style=flat-square)
 
@@ -322,7 +322,7 @@ Desktop-Tool zum Crosslisting auf Second-Hand-Marktplätzen.
 
 Kollaborative Schreibwerkstatt-App, um Texte gemeinsam zu entwerfen, mit Änderungsverfolgung, Änderungsanträgen und PDF-Export. CI mit statischer Analyse, Mutation Testing und E2E-Tests.
 
-`Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
+`Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
 
 ![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square)
 
