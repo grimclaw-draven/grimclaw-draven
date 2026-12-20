@@ -117,7 +117,7 @@ Digital score sheet for dice games with real dice: several players on one device
 
 `Flutter` `Dart`
 
-![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in planning](https://img.shields.io/badge/in_planning-0969da?style=flat-square)
+![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in development](https://img.shields.io/badge/in_development-bf8700?style=flat-square)
 
 </td>
 </tr>
@@ -141,7 +141,7 @@ Desktop crosslisting tool for second-hand marketplaces.
 
 `Tauri 2` `Rust` `React` `TypeScript` `SQLite`
 
-![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in planning](https://img.shields.io/badge/in_planning-0969da?style=flat-square)
+![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in development](https://img.shields.io/badge/in_development-bf8700?style=flat-square)
 
 </td>
 </tr>
@@ -154,7 +154,7 @@ Collaborative writing workshop app for drafting texts together, with change trac
 
 `Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
 
-![private](https://img.shields.io/badge/private-6e7781?style=flat-square)
+![private](https://img.shields.io/badge/private-6e7781?style=flat-square) ![in development](https://img.shields.io/badge/in_development-bf8700?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -324,7 +324,7 @@ Digitaler Punktezettel für Würfelspiele mit echten Würfeln: mehrere Spielende
 
 `Flutter` `Dart`
 
-![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Planung](https://img.shields.io/badge/in_Planung-0969da?style=flat-square)
+![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Entwicklung](https://img.shields.io/badge/in_Entwicklung-bf8700?style=flat-square)
 
 </td>
 </tr>
@@ -348,7 +348,7 @@ Desktop-Tool zum Crosslisting auf Second-Hand-Marktplätzen.
 
 `Tauri 2` `Rust` `React` `TypeScript` `SQLite`
 
-![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Planung](https://img.shields.io/badge/in_Planung-0969da?style=flat-square)
+![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Entwicklung](https://img.shields.io/badge/in_Entwicklung-bf8700?style=flat-square)
 
 </td>
 </tr>
@@ -361,7 +361,7 @@ Kollaborative Schreibwerkstatt-App, um Texte gemeinsam zu entwerfen, mit Änderu
 
 `Laravel` `PHP 8.5` `Inertia` `React 19` `TypeScript` `Tailwind 4` `PostgreSQL`
 
-![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square)
+![privat](https://img.shields.io/badge/privat-6e7781?style=flat-square) ![in Entwicklung](https://img.shields.io/badge/in_Entwicklung-bf8700?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
